@@ -53,7 +53,19 @@ const opportunitySchema = new mongoose.Schema(
 
         applicationLink: {
             type: String,
-            required: true
+            required: true,
+            trim: true,
+            validate: {
+                validator: (value) => {
+                    try {
+                        const url = new URL(value);
+                        return url.protocol === "http:" || url.protocol === "https:";
+                    } catch {
+                        return false;
+                    }
+                },
+                message: "Application link must be a valid http or https URL"
+            }
         },
 
         featured: {

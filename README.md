@@ -10,7 +10,7 @@ The platform brings relevant opportunities into one place, allowing students to 
 
 **Project Type:** Full-Stack Web Application
 
-**Development Status:** In Progress
+**Development Status:** MVP Complete
 
 ---
 
@@ -377,32 +377,32 @@ OpportunityHub/
 
 ## Phase 2 – Database Development
 - [x] Create Opportunity model.
-- [ ] Create UserActivity model.
-- [ ] Insert sample opportunity data.
-- [ ] Verify database operations.
+- [x] Create UserActivity model.
+- [x] Insert sample opportunity data.
+- [x] Verify database operations.
 
 ## Phase 3 – Backend API Development
-- [ ] GET all opportunities.
-- [ ] GET opportunity by ID.
-- [ ] POST new opportunity.
-- [ ] PUT opportunity.
-- [ ] DELETE opportunity.
-- [ ] Implement search and filters.
-- [ ] Implement admin authorization.
+- [x] GET all opportunities.
+- [x] GET opportunity by ID.
+- [x] POST new opportunity.
+- [x] PUT opportunity.
+- [x] DELETE opportunity.
+- [x] Implement search and filters.
+- [x] Implement admin authorization.
 
 ## Phase 4 – Frontend Development
-- [ ] Home page.
-- [ ] Explore page.
-- [ ] Opportunity details page.
-- [ ] Saved opportunities page.
-- [ ] Admin dashboard.
-- [ ] Connect frontend with backend.
+- [x] Home page.
+- [x] Explore page.
+- [x] Opportunity details page.
+- [x] Saved opportunities page.
+- [x] Admin dashboard.
+- [x] Connect frontend with backend.
 
 ## Phase 5 – Student Activity
-- [ ] Generate anonymous user ID.
-- [ ] Save and remove opportunities.
-- [ ] Track application status.
-- [ ] Display saved opportunities.
+- [x] Generate anonymous user ID.
+- [x] Save and remove opportunities.
+- [x] Track application status.
+- [x] Display saved opportunities.
 
 ## Phase 6 – Testing and Deployment
 - [ ] Test backend APIs.
